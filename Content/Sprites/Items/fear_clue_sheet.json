@@ -1,0 +1,72 @@
+{
+  "cell_width": 128,
+  "cell_height": 128,
+  "world_height_m": 1.8,
+  "directions": 1,
+  "view_pitch_deg": 35,
+  "animations": [
+    {
+      "name": "torn_basket",
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "broken_amulet",
+      "row": 1,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "torn_shelter",
+      "row": 2,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "cold_fire_pit",
+      "row": 3,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "dropped_spear",
+      "row": 4,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "stuck_weapons",
+      "row": 5,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "amulet_cluster",
+      "row": 6,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    }
+  ]
+}

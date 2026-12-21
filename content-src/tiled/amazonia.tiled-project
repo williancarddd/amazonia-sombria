@@ -1,0 +1,826 @@
+{
+    "automappingRulesFile": "",
+    "commands": [],
+    "extensionsPath": "extensions",
+    "folders": [
+        "../../Content/World",
+        "tilesets"
+    ],
+    "properties": [],
+    "propertyTypes": [
+        {
+            "id": 1,
+            "name": "ZoneId",
+            "storageType": "string",
+            "type": "enum",
+            "values": [
+                "ancients_edge",
+                "jaguar_village",
+                "lights_crater",
+                "master_clearing",
+                "season_igapo",
+                "thorn_village",
+                "water_quarry"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "id": 2,
+            "name": "EnemyId",
+            "storageType": "string",
+            "type": "enum",
+            "values": [
+                "deep_bark",
+                "hungry_echo",
+                "master_kaue",
+                "timbo_spitter",
+                "touched_shade",
+                "twisted_beast",
+                "voice_echo",
+                "void_anhanga"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "id": 3,
+            "name": "NpcId",
+            "storageType": "string",
+            "type": "enum",
+            "values": [
+                "elder_itajuba",
+                "guardian_araca",
+                "guardian_moacir",
+                "master_kaue",
+                "merchant_tupiara",
+                "mother_yara",
+                "shaman_iaracaba",
+                "shaman_jaguara"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "id": 4,
+            "name": "CampfireId",
+            "storageType": "string",
+            "type": "enum",
+            "values": [
+                "campfire_ancients_edge",
+                "campfire_jaguar_village",
+                "campfire_lights_crater",
+                "campfire_master_clearing",
+                "campfire_season_igapo",
+                "campfire_thorn_village",
+                "campfire_water_quarry"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "id": 5,
+            "name": "ObjectiveId",
+            "storageType": "string",
+            "type": "enum",
+            "values": [
+                "m1_obj1",
+                "m1_obj2",
+                "m1_obj3",
+                "m1_obj4",
+                "m2_obj1",
+                "m2_obj2",
+                "m2_obj3",
+                "m2_obj4",
+                "m3_obj1",
+                "m3_obj2",
+                "m3_obj3",
+                "m3_obj4",
+                "m3_obj_clue",
+                "m4_obj1",
+                "m4_obj2",
+                "m4_obj3",
+                "m4_obj4",
+                "m5_obj1",
+                "m5_obj2",
+                "m5_obj3",
+                "m6_obj1",
+                "m6_obj2",
+                "m6_obj3",
+                "m7_obj1",
+                "m7_obj2",
+                "m7_obj3",
+                "m8_obj1",
+                "m8_obj2",
+                "m8_obj3"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "id": 6,
+            "name": "PropAssetId",
+            "storageType": "string",
+            "type": "enum",
+            "values": [
+                "nat_acai_buriti_palm",
+                "nat_brazil_nut_tree",
+                "nat_collectible_herbs",
+                "nat_dead_hollow_tree",
+                "nat_fallen_wood",
+                "nat_giant_water_lily",
+                "nat_igapo_roots",
+                "nat_kapok_tree",
+                "nat_leafcutter_anthill",
+                "nat_mist_fungus",
+                "nat_quarry_rocks",
+                "nat_reusable_base_pack",
+                "nat_river_stones",
+                "nat_termite_mound",
+                "nat_thorn_bush_vine",
+                "prop_canoe",
+                "prop_clay_pot",
+                "prop_fear_trace_body",
+                "prop_firewood_stack",
+                "prop_seal_stones",
+                "prop_training_post",
+                "str_ancients_ruins",
+                "str_crater_altar",
+                "str_fear_clue_props",
+                "str_five_paths_totem",
+                "str_root_seal",
+                "str_stilt_house",
+                "str_stone_campfire",
+                "str_trade_hut",
+                "str_village_fence",
+                "str_vine_bridge"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "id": 7,
+            "name": "ScatterAssetIds",
+            "storageType": "string",
+            "type": "enum",
+            "values": [
+                "nat_acai_buriti_palm",
+                "nat_brazil_nut_tree",
+                "nat_dead_hollow_tree",
+                "nat_fallen_wood",
+                "nat_giant_water_lily",
+                "nat_igapo_roots",
+                "nat_kapok_tree",
+                "nat_leafcutter_anthill",
+                "nat_mist_fungus",
+                "nat_quarry_rocks",
+                "nat_reusable_base_pack",
+                "nat_river_stones",
+                "nat_termite_mound",
+                "nat_thorn_bush_vine"
+            ],
+            "valuesAsFlags": true
+        },
+        {
+            "id": 8,
+            "name": "GroundMaterial",
+            "storageType": "string",
+            "type": "enum",
+            "values": [
+                "forest_floor",
+                "igapo_mud",
+                "quarry_stone",
+                "crater_ash",
+                "grass",
+                "riverbed",
+                "trail_dirt"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "id": 9,
+            "name": "ShopId",
+            "storageType": "string",
+            "type": "enum",
+            "values": [
+                "shop_ancients_edge",
+                "shop_jaguar_village",
+                "shop_season_igapo",
+                "shop_thorn_village",
+                "shop_water_quarry"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "id": 10,
+            "name": "AtmospherePresetId",
+            "storageType": "string",
+            "type": "enum",
+            "values": [
+                "ancients_edge",
+                "clearing",
+                "crater",
+                "default",
+                "igapo",
+                "quarry",
+                "riverbank",
+                "thicket"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "id": 11,
+            "name": "AmbientSchedule",
+            "storageType": "string",
+            "type": "enum",
+            "values": [
+                "always",
+                "daylight",
+                "nightfall"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "id": 12,
+            "name": "ItemId",
+            "storageType": "string",
+            "type": "enum",
+            "values": [
+                "ancients_spear",
+                "ash_travel_scroll",
+                "basalt_maul",
+                "bone_claw",
+                "bone_vine_amulet",
+                "caiman_cuirass",
+                "copaiba_lantern",
+                "dragonblood_extract",
+                "dryleaf_cape",
+                "fiber_cloak",
+                "guarana_broth",
+                "harpia_plume",
+                "hunter_tracks_bundle",
+                "igapo_storm_mantle",
+                "itauba_club",
+                "jaguar_tooth",
+                "obsidian_blade",
+                "repair_scroll",
+                "rift_amulet",
+                "river_stone",
+                "samauma_seed",
+                "smoke_gourd",
+                "storm_staff",
+                "timbo_vine",
+                "tucum_blowgun"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "id": 13,
+            "name": "MissionId",
+            "storageType": "string",
+            "type": "enum",
+            "values": [
+                "",
+                "m1_clearing",
+                "m2_riverbank",
+                "m3_thorns",
+                "m4_quarry",
+                "m5_igapo",
+                "m6_dark_night",
+                "m7_no_return",
+                "m8_dead_lights"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "id": 14,
+            "name": "FearClueDialogueId",
+            "storageType": "string",
+            "type": "enum",
+            "values": [
+                "clue_m2_camp",
+                "clue_m3_amulet",
+                "clue_m5_weapons",
+                "clue_m7_tree"
+            ],
+            "valuesAsFlags": false
+        },
+        {
+            "color": "#ff808080",
+            "drawFill": true,
+            "id": 20,
+            "members": [
+                {
+                    "name": "zone_id",
+                    "type": "string",
+                    "value": "ancients_edge",
+                    "propertyType": "ZoneId"
+                },
+                {
+                    "name": "seed",
+                    "type": "int",
+                    "value": 0
+                }
+            ],
+            "name": "Region",
+            "type": "class",
+            "useAs": [
+                "map"
+            ]
+        },
+        {
+            "color": "#ffd04040",
+            "drawFill": true,
+            "id": 21,
+            "members": [
+                {
+                    "name": "enemy_id",
+                    "type": "string",
+                    "value": "deep_bark",
+                    "propertyType": "EnemyId"
+                },
+                {
+                    "name": "count",
+                    "type": "int",
+                    "value": 1
+                },
+                {
+                    "name": "patrol_radius_m",
+                    "type": "float",
+                    "value": 0.0
+                },
+                {
+                    "name": "night_only",
+                    "type": "bool",
+                    "value": false
+                },
+                {
+                    "name": "from_mission_id",
+                    "type": "string",
+                    "value": "",
+                    "propertyType": "MissionId"
+                }
+            ],
+            "name": "Spawner",
+            "type": "class",
+            "useAs": [
+                "object"
+            ]
+        },
+        {
+            "color": "#fff08a30",
+            "drawFill": true,
+            "id": 22,
+            "members": [
+                {
+                    "name": "campfire_id",
+                    "type": "string",
+                    "value": "campfire_ancients_edge",
+                    "propertyType": "CampfireId"
+                }
+            ],
+            "name": "Campfire",
+            "type": "class",
+            "useAs": [
+                "object"
+            ]
+        },
+        {
+            "color": "#ff4080e0",
+            "drawFill": true,
+            "id": 23,
+            "members": [
+                {
+                    "name": "npc_id",
+                    "type": "string",
+                    "value": "elder_itajuba",
+                    "propertyType": "NpcId"
+                }
+            ],
+            "name": "NpcSpawn",
+            "type": "class",
+            "useAs": [
+                "object"
+            ]
+        },
+        {
+            "color": "#ffe0d040",
+            "drawFill": true,
+            "id": 24,
+            "members": [
+                {
+                    "name": "trigger_id",
+                    "type": "string",
+                    "value": ""
+                },
+                {
+                    "name": "once",
+                    "type": "bool",
+                    "value": true
+                }
+            ],
+            "name": "Trigger",
+            "type": "class",
+            "useAs": [
+                "object"
+            ]
+        },
+        {
+            "color": "#ffa050d0",
+            "drawFill": true,
+            "id": 25,
+            "members": [
+                {
+                    "name": "zone_id",
+                    "type": "string",
+                    "value": "ancients_edge",
+                    "propertyType": "ZoneId"
+                }
+            ],
+            "name": "RootSeal",
+            "type": "class",
+            "useAs": [
+                "object"
+            ]
+        },
+        {
+            "color": "#ff9a7040",
+            "drawFill": true,
+            "id": 26,
+            "members": [
+                {
+                    "name": "asset_id",
+                    "type": "string",
+                    "value": "nat_acai_buriti_palm",
+                    "propertyType": "PropAssetId"
+                },
+                {
+                    "name": "scale",
+                    "type": "float",
+                    "value": 1.0
+                },
+                {
+                    "name": "collides",
+                    "type": "bool",
+                    "value": true
+                },
+                {
+                    "name": "destructible",
+                    "type": "bool",
+                    "value": false
+                },
+                {
+                    "name": "max_health",
+                    "type": "float",
+                    "value": 0.0
+                },
+                {
+                    "name": "variant",
+                    "type": "string",
+                    "value": ""
+                }
+            ],
+            "name": "Prop",
+            "type": "class",
+            "useAs": [
+                "object"
+            ]
+        },
+        {
+            "color": "#5540a040",
+            "drawFill": true,
+            "id": 27,
+            "members": [
+                {
+                    "name": "asset_ids",
+                    "type": "string",
+                    "value": "",
+                    "propertyType": "ScatterAssetIds"
+                },
+                {
+                    "name": "density_per_m2",
+                    "type": "float",
+                    "value": 0.0
+                },
+                {
+                    "name": "min_spacing_m",
+                    "type": "float",
+                    "value": 1.0
+                },
+                {
+                    "name": "scale_min",
+                    "type": "float",
+                    "value": 1.0
+                },
+                {
+                    "name": "scale_max",
+                    "type": "float",
+                    "value": 1.0
+                },
+                {
+                    "name": "on_water",
+                    "type": "bool",
+                    "value": false
+                },
+                {
+                    "name": "edge_falloff_m",
+                    "type": "float",
+                    "value": 0.0
+                }
+            ],
+            "name": "ScatterArea",
+            "type": "class",
+            "useAs": [
+                "object"
+            ]
+        },
+        {
+            "color": "#ffffc800",
+            "drawFill": true,
+            "id": 28,
+            "members": [
+                {
+                    "name": "objective_id",
+                    "type": "string",
+                    "value": "m1_obj1",
+                    "propertyType": "ObjectiveId"
+                }
+            ],
+            "name": "ObjectiveMarker",
+            "type": "class",
+            "useAs": [
+                "object"
+            ]
+        },
+        {
+            "color": "#ffffffff",
+            "drawFill": true,
+            "id": 29,
+            "members": [
+                {
+                    "name": "spawn_id",
+                    "type": "string",
+                    "value": ""
+                }
+            ],
+            "name": "PlayerStart",
+            "type": "class",
+            "useAs": [
+                "object"
+            ]
+        },
+        {
+            "color": "#664090d0",
+            "drawFill": true,
+            "id": 30,
+            "members": [
+                {
+                    "name": "depth_m",
+                    "type": "float",
+                    "value": 1.0
+                }
+            ],
+            "name": "Water",
+            "type": "class",
+            "useAs": [
+                "object"
+            ]
+        },
+        {
+            "color": "#ff3070c0",
+            "drawFill": true,
+            "id": 31,
+            "members": [
+                {
+                    "name": "width_m",
+                    "type": "float",
+                    "value": 10.0
+                },
+                {
+                    "name": "depth_m",
+                    "type": "float",
+                    "value": 2.0
+                }
+            ],
+            "name": "River",
+            "type": "class",
+            "useAs": [
+                "object"
+            ]
+        },
+        {
+            "color": "#ffe0d0a0",
+            "drawFill": true,
+            "id": 39,
+            "members": [
+                {
+                    "name": "width_m",
+                    "type": "float",
+                    "value": 3.0
+                }
+            ],
+            "name": "ClearPath",
+            "type": "class",
+            "useAs": [
+                "object"
+            ]
+        },
+        {
+            "color": "#ffd04040",
+            "drawFill": true,
+            "id": 40,
+            "members": [
+                {
+                    "name": "enemy_id",
+                    "type": "string",
+                    "value": "deep_bark",
+                    "propertyType": "EnemyId"
+                }
+            ],
+            "name": "BossArena",
+            "type": "class",
+            "useAs": [
+                "object"
+            ]
+        },
+        {
+            "color": "#ffd0b040",
+            "drawFill": true,
+            "id": 32,
+            "members": [
+                {
+                    "name": "shop_id",
+                    "type": "string",
+                    "value": "shop_ancients_edge",
+                    "propertyType": "ShopId"
+                }
+            ],
+            "name": "Shop",
+            "type": "class",
+            "useAs": [
+                "object"
+            ]
+        },
+        {
+            "color": "#44806040",
+            "drawFill": true,
+            "id": 33,
+            "members": [
+                {
+                    "name": "height_m",
+                    "type": "float",
+                    "value": 0.0
+                },
+                {
+                    "name": "blend_m",
+                    "type": "float",
+                    "value": 8.0
+                },
+                {
+                    "name": "roughness_m",
+                    "type": "float",
+                    "value": 0.0
+                }
+            ],
+            "name": "HeightArea",
+            "type": "class",
+            "useAs": [
+                "object"
+            ]
+        },
+        {
+            "color": "#ffc08040",
+            "drawFill": true,
+            "id": 34,
+            "members": [
+                {
+                    "name": "width_m",
+                    "type": "float",
+                    "value": 6.0
+                },
+                {
+                    "name": "from_height_m",
+                    "type": "float",
+                    "value": 0.0
+                },
+                {
+                    "name": "to_height_m",
+                    "type": "float",
+                    "value": 0.0
+                }
+            ],
+            "name": "Ramp",
+            "type": "class",
+            "useAs": [
+                "object"
+            ]
+        },
+        {
+            "color": "#3390a0c0",
+            "drawFill": true,
+            "id": 35,
+            "members": [
+                {
+                    "name": "preset_id",
+                    "type": "string",
+                    "value": "default",
+                    "propertyType": "AtmospherePresetId"
+                },
+                {
+                    "name": "blend_m",
+                    "type": "float",
+                    "value": 40.0
+                }
+            ],
+            "name": "Atmosphere",
+            "type": "class",
+            "useAs": [
+                "object"
+            ]
+        },
+        {
+            "color": "#ff60c0a0",
+            "drawFill": true,
+            "id": 36,
+            "members": [
+                {
+                    "name": "cue_id",
+                    "type": "string",
+                    "value": ""
+                },
+                {
+                    "name": "schedule",
+                    "type": "string",
+                    "value": "always",
+                    "propertyType": "AmbientSchedule"
+                },
+                {
+                    "name": "gain",
+                    "type": "float",
+                    "value": 1.0
+                }
+            ],
+            "name": "AmbientEmitter",
+            "type": "class",
+            "useAs": [
+                "object"
+            ]
+        },
+        {
+            "color": "#ffe0a020",
+            "drawFill": true,
+            "id": 37,
+            "members": [
+                {
+                    "name": "item_id",
+                    "type": "string",
+                    "value": "ancients_spear",
+                    "propertyType": "ItemId"
+                },
+                {
+                    "name": "quantity",
+                    "type": "int",
+                    "value": 1
+                },
+                {
+                    "name": "mission_id",
+                    "type": "string",
+                    "value": "",
+                    "propertyType": "MissionId"
+                },
+                {
+                    "name": "respawn",
+                    "type": "bool",
+                    "value": false
+                },
+                {
+                    "name": "variant",
+                    "type": "string",
+                    "value": ""
+                }
+            ],
+            "name": "Pickup",
+            "type": "class",
+            "useAs": [
+                "object"
+            ]
+        },
+        {
+            "color": "#ffc02040",
+            "drawFill": true,
+            "id": 38,
+            "members": [
+                {
+                    "name": "dialogue_id",
+                    "type": "string",
+                    "value": "clue_m2_camp",
+                    "propertyType": "FearClueDialogueId"
+                },
+                {
+                    "name": "radius_m",
+                    "type": "float",
+                    "value": 2.5
+                }
+            ],
+            "name": "Clue",
+            "type": "class",
+            "useAs": [
+                "object"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,55 @@
+{
+    "maps": [
+        {
+            "fileName": "Regions/master_clearing.tmj",
+            "x": 5120,
+            "y": 5120,
+            "width": 5120,
+            "height": 5120
+        },
+        {
+            "fileName": "Regions/jaguar_village.tmj",
+            "x": 0,
+            "y": 10240,
+            "width": 10240,
+            "height": 5120
+        },
+        {
+            "fileName": "Regions/thorn_village.tmj",
+            "x": 0,
+            "y": 0,
+            "width": 5120,
+            "height": 10240
+        },
+        {
+            "fileName": "Regions/water_quarry.tmj",
+            "x": 5120,
+            "y": 0,
+            "width": 10240,
+            "height": 5120
+        },
+        {
+            "fileName": "Regions/season_igapo.tmj",
+            "x": 10240,
+            "y": 5120,
+            "width": 5120,
+            "height": 10240
+        },
+        {
+            "fileName": "Regions/ancients_edge.tmj",
+            "x": 15360,
+            "y": 0,
+            "width": 5120,
+            "height": 10240
+        },
+        {
+            "fileName": "Regions/lights_crater.tmj",
+            "x": 15360,
+            "y": 10240,
+            "width": 5120,
+            "height": 5120
+        }
+    ],
+    "onlyShowAdjacentMaps": false,
+    "type": "world"
+}

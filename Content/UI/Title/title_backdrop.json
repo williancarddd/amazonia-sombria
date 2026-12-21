@@ -1,0 +1,18 @@
+{
+  "canvas_width": 1536,
+  "canvas_height": 864,
+  "view_cover_margin": 1.04,
+  "parallax_px": [20, 8],
+  "layers": [
+    { "file": "title_sky.png", "depth": 0.05, "sway_px": 0.0 },
+    { "file": "title_canopy_far.png", "depth": 0.20, "sway_px": 1.5 },
+    { "file": "title_forest_mid.png", "depth": 0.45, "sway_px": 2.5 },
+    { "file": "title_ground.png", "depth": 0.70, "sway_px": 0.0 },
+    { "file": "title_foreground.png", "depth": 1.00, "sway_px": 6.0 }
+  ],
+  "fire": { "x": 375, "y": 732, "layer": 3, "scale": 3.2 },
+  "protagonist": { "x": 250, "y": 835, "layer": 3, "scale": 3, "clip": "idle_ne" },
+  "eyes": { "x": 1260, "y": 360, "width": 140, "height": 140, "layer": 2, "scale": 1.6, "interval_s": [20, 40] },
+  "lightning_interval_s": [35, 80],
+  "mist_y": [450, 520]
+}

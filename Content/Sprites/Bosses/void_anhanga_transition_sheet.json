@@ -1,0 +1,18 @@
+{
+  "cell_width": 512,
+  "cell_height": 512,
+  "world_height_m": 8.0,
+  "directions": 1,
+  "view_pitch_deg": 40,
+  "animations": [
+    {
+      "name": "transition",
+      "row": 0,
+      "frames": 8,
+      "fps": 10,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    }
+  ]
+}

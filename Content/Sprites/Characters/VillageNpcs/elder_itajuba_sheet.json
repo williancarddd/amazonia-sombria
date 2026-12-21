@@ -1,0 +1,63 @@
+{
+  "cell_width": 128,
+  "cell_height": 128,
+  "world_height_m": 1.6,
+  "directions": 4,
+  "view_pitch_deg": 35,
+  "animations": [
+    {
+      "name": "idle_s",
+      "row": 0,
+      "frames": 4,
+      "fps": 6.0,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "idle_e",
+      "row": 1,
+      "frames": 4,
+      "fps": 6.0,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "idle_n",
+      "row": 2,
+      "frames": 4,
+      "fps": 6.0,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "talk_s",
+      "row": 3,
+      "frames": 4,
+      "fps": 8.0,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "talk_e",
+      "row": 4,
+      "frames": 4,
+      "fps": 8.0,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "talk_n",
+      "row": 5,
+      "frames": 4,
+      "fps": 8.0,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    }
+  ]
+}

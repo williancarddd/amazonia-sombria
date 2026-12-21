@@ -1,0 +1,336 @@
+{
+  "cell_width": 280,
+  "cell_height": 316,
+  "world_height_m": 2.4,
+  "directions": 8,
+  "view_pitch_deg": 40.0,
+  "pixels_per_m": 96,
+  "ground_offset_px": 38,
+  "animations": [
+    {
+      "name": "idle_s",
+      "row": 0,
+      "col": 0,
+      "frames": 4,
+      "fps": 5,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "idle_se",
+      "row": 0,
+      "col": 4,
+      "frames": 4,
+      "fps": 5,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "idle_e",
+      "row": 0,
+      "col": 8,
+      "frames": 4,
+      "fps": 5,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "idle_ne",
+      "row": 1,
+      "col": 0,
+      "frames": 4,
+      "fps": 5,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "idle_n",
+      "row": 1,
+      "col": 4,
+      "frames": 4,
+      "fps": 5,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "patrol_s",
+      "row": 1,
+      "col": 8,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "patrol_se",
+      "row": 2,
+      "col": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "patrol_e",
+      "row": 2,
+      "col": 6,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "patrol_ne",
+      "row": 3,
+      "col": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "patrol_n",
+      "row": 3,
+      "col": 6,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "alert_s",
+      "row": 4,
+      "col": 0,
+      "frames": 3,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "alert_se",
+      "row": 4,
+      "col": 3,
+      "frames": 3,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "alert_e",
+      "row": 4,
+      "col": 6,
+      "frames": 3,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "alert_ne",
+      "row": 4,
+      "col": 9,
+      "frames": 3,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "alert_n",
+      "row": 5,
+      "col": 0,
+      "frames": 3,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "attack_s",
+      "row": 5,
+      "col": 3,
+      "frames": 6,
+      "fps": 10,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_se",
+      "row": 6,
+      "col": 0,
+      "frames": 6,
+      "fps": 10,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_e",
+      "row": 6,
+      "col": 6,
+      "frames": 6,
+      "fps": 10,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_ne",
+      "row": 7,
+      "col": 0,
+      "frames": 6,
+      "fps": 10,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_n",
+      "row": 7,
+      "col": 6,
+      "frames": 6,
+      "fps": 10,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "hurt_s",
+      "row": 0,
+      "col": 12,
+      "frames": 2,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "hurt_se",
+      "row": 2,
+      "col": 12,
+      "frames": 2,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "hurt_e",
+      "row": 3,
+      "col": 12,
+      "frames": 2,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "hurt_ne",
+      "row": 4,
+      "col": 12,
+      "frames": 2,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "hurt_n",
+      "row": 5,
+      "col": 9,
+      "frames": 2,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "death_s",
+      "row": 8,
+      "col": 0,
+      "frames": 6,
+      "fps": 7,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "death_se",
+      "row": 8,
+      "col": 6,
+      "frames": 6,
+      "fps": 7,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "death_e",
+      "row": 9,
+      "col": 0,
+      "frames": 6,
+      "fps": 7,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "death_ne",
+      "row": 9,
+      "col": 6,
+      "frames": 6,
+      "fps": 7,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "death_n",
+      "row": 10,
+      "col": 0,
+      "frames": 6,
+      "fps": 7,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    }
+  ]
+}

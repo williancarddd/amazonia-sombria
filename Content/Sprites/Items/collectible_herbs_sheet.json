@@ -1,0 +1,36 @@
+{
+  "cell_width": 64,
+  "cell_height": 64,
+  "world_height_m": 0.6,
+  "directions": 1,
+  "view_pitch_deg": 35,
+  "animations": [
+    {
+      "name": "guarana",
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "dragonblood",
+      "row": 1,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "timbo",
+      "row": 2,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    }
+  ]
+}

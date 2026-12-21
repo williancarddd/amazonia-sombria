@@ -1,0 +1,216 @@
+{
+  "cell_width": 64,
+  "cell_height": 64,
+  "icons": [
+    {
+      "id": "itauba_club",
+      "col": 0,
+      "row": 0
+    },
+    {
+      "id": "storm_staff",
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": "tucum_blowgun",
+      "col": 2,
+      "row": 0
+    },
+    {
+      "id": "obsidian_blade",
+      "col": 3,
+      "row": 0
+    },
+    {
+      "id": "bone_claw",
+      "col": 4,
+      "row": 0
+    },
+    {
+      "id": "fiber_cloak",
+      "col": 0,
+      "row": 1
+    },
+    {
+      "id": "caiman_cuirass",
+      "col": 1,
+      "row": 1
+    },
+    {
+      "id": "dryleaf_cape",
+      "col": 2,
+      "row": 1
+    },
+    {
+      "id": "jaguar_tooth",
+      "col": 3,
+      "row": 1
+    },
+    {
+      "id": "river_stone",
+      "col": 4,
+      "row": 1
+    },
+    {
+      "id": "samauma_seed",
+      "col": 0,
+      "row": 2
+    },
+    {
+      "id": "harpia_plume",
+      "col": 1,
+      "row": 2
+    },
+    {
+      "id": "basalt_maul",
+      "col": 2,
+      "row": 2
+    },
+    {
+      "id": "ancients_spear",
+      "col": 3,
+      "row": 2
+    },
+    {
+      "id": "igapo_storm_mantle",
+      "col": 4,
+      "row": 2
+    },
+    {
+      "id": "igapo_staff",
+      "col": 0,
+      "row": 3
+    },
+    {
+      "id": "paxiuba_blowgun",
+      "col": 1,
+      "row": 3
+    },
+    {
+      "id": "cold_ash_blade",
+      "col": 2,
+      "row": 3
+    },
+    {
+      "id": "harpia_claws",
+      "col": 3,
+      "row": 3
+    },
+    {
+      "id": "ancients_rod",
+      "col": 4,
+      "row": 3
+    },
+    {
+      "id": "dead_lights_core",
+      "col": 0,
+      "row": 4
+    },
+    {
+      "id": "itauba_club_broken",
+      "col": 1,
+      "row": 4
+    },
+    {
+      "id": "storm_staff_broken",
+      "col": 2,
+      "row": 4
+    },
+    {
+      "id": "tucum_blowgun_broken",
+      "col": 3,
+      "row": 4
+    },
+    {
+      "id": "obsidian_blade_broken",
+      "col": 4,
+      "row": 4
+    },
+    {
+      "id": "bone_claw_broken",
+      "col": 0,
+      "row": 5
+    },
+    {
+      "id": "fiber_cloak_broken",
+      "col": 1,
+      "row": 5
+    },
+    {
+      "id": "caiman_cuirass_broken",
+      "col": 2,
+      "row": 5
+    },
+    {
+      "id": "dryleaf_cape_broken",
+      "col": 3,
+      "row": 5
+    },
+    {
+      "id": "jaguar_tooth_broken",
+      "col": 4,
+      "row": 5
+    },
+    {
+      "id": "river_stone_broken",
+      "col": 0,
+      "row": 6
+    },
+    {
+      "id": "samauma_seed_broken",
+      "col": 1,
+      "row": 6
+    },
+    {
+      "id": "harpia_plume_broken",
+      "col": 2,
+      "row": 6
+    },
+    {
+      "id": "basalt_maul_broken",
+      "col": 3,
+      "row": 6
+    },
+    {
+      "id": "ancients_spear_broken",
+      "col": 4,
+      "row": 6
+    },
+    {
+      "id": "igapo_storm_mantle_broken",
+      "col": 0,
+      "row": 7
+    },
+    {
+      "id": "igapo_staff_broken",
+      "col": 1,
+      "row": 7
+    },
+    {
+      "id": "paxiuba_blowgun_broken",
+      "col": 2,
+      "row": 7
+    },
+    {
+      "id": "cold_ash_blade_broken",
+      "col": 3,
+      "row": 7
+    },
+    {
+      "id": "harpia_claws_broken",
+      "col": 4,
+      "row": 7
+    },
+    {
+      "id": "ancients_rod_broken",
+      "col": 0,
+      "row": 8
+    },
+    {
+      "id": "dead_lights_core_broken",
+      "col": 1,
+      "row": 8
+    }
+  ]
+}

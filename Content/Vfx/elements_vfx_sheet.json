@@ -1,0 +1,95 @@
+{
+  "cell_width": 256,
+  "cell_height": 256,
+  "columns": 4,
+  "rows": 4,
+  "noise_tile": "vfx_noise_tile.png",
+  "meshes": [
+    "Meshes/vfx_pillar.obj",
+    "Meshes/vfx_ring.obj",
+    "Meshes/vfx_vortex.obj",
+    "Meshes/vfx_dome.obj"
+  ],
+  "sprites": [
+    {
+      "id": "puddle_mask",
+      "col": 0,
+      "row": 0
+    },
+    {
+      "id": "tribal_ring",
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": "scorch_trail",
+      "col": 2,
+      "row": 0
+    },
+    {
+      "id": "vortex_spiral",
+      "col": 3,
+      "row": 0
+    },
+    {
+      "id": "plasma_beam",
+      "col": 0,
+      "row": 1
+    },
+    {
+      "id": "lightning_bolt",
+      "col": 1,
+      "row": 1
+    },
+    {
+      "id": "lightning_pillar",
+      "col": 2,
+      "row": 1
+    },
+    {
+      "id": "ripple_ring",
+      "col": 3,
+      "row": 1
+    },
+    {
+      "id": "bubble_0",
+      "col": 0,
+      "row": 2
+    },
+    {
+      "id": "bubble_1",
+      "col": 1,
+      "row": 2
+    },
+    {
+      "id": "bubble_2",
+      "col": 2,
+      "row": 2
+    },
+    {
+      "id": "bubble_3",
+      "col": 3,
+      "row": 2
+    },
+    {
+      "id": "rain_streak",
+      "col": 0,
+      "row": 3
+    },
+    {
+      "id": "electric_arc",
+      "col": 1,
+      "row": 3
+    },
+    {
+      "id": "ozone_smoke",
+      "col": 2,
+      "row": 3
+    },
+    {
+      "id": "glow_core",
+      "col": 3,
+      "row": 3
+    }
+  ]
+}

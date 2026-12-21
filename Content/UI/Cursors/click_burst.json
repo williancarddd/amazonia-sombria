@@ -1,0 +1,26 @@
+{
+  "cell_width": 96,
+  "cell_height": 96,
+  "icons": [
+    {
+      "id": "burst_0",
+      "col": 0,
+      "row": 0
+    },
+    {
+      "id": "burst_1",
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": "burst_2",
+      "col": 2,
+      "row": 0
+    },
+    {
+      "id": "burst_3",
+      "col": 3,
+      "row": 0
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# dead_tree_01: materials ending in _cutout are alpha-tested
+newmtl TreeBarkUV
+Kd 1 1 1
+map_Kd dead_tree_01_TreeBarkUV.png

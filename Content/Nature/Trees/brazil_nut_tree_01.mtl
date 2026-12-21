@@ -1,0 +1,8 @@
+# brazil_nut_tree_01: materials ending in _cutout are alpha-tested
+newmtl TreeBark
+Kd 1 1 1
+map_Kd brazil_nut_tree_bark.png
+
+newmtl Leaf_cutout
+Kd 1 1 1
+map_Kd brazil_nut_tree_leaf_cutout.png

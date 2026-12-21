@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, hml, dev ]
+  pull_request:
+    branches: [ main, hml, dev ]
+
+jobs:
+  build-and-test:
+    strategy:
+      matrix:
+        os: [ ubuntu-latest, windows-latest ]
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Restore
+        run: dotnet restore AmazoniaSombria.sln
+
+      - name: Build (Release)
+        run: dotnet build AmazoniaSombria.sln -c Release --no-restore
+
+      - name: Generate reference content database
+        run: dotnet run --project tools/DataBuilder --no-build -c Release -- --output "${{ runner.temp }}/game_data.db"
+
+      - name: Test
+        env:
+          AMAZONIA_REFERENCE_CONTENT_DB: ${{ runner.temp }}/game_data.db
+        run: dotnet test AmazoniaSombria.sln -c Release --no-build

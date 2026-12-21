@@ -1,0 +1,24 @@
+# trade_hut: materials ending in _cutout are alpha-tested
+newmtl thatch
+Kd 1 1 1
+map_Kd trade_hut_thatch.png
+
+newmtl thatch_edge_cutout
+Kd 1 1 1
+map_Kd trade_hut_thatch_edge_cutout.png
+
+newmtl sawali_diamond
+Kd 1 1 1
+map_Kd trade_hut_sawali_diamond.png
+
+newmtl bamboo
+Kd 1 1 1
+map_Kd trade_hut_bamboo.png
+
+newmtl timber
+Kd 1 1 1
+map_Kd trade_hut_timber.png
+
+newmtl plank
+Kd 1 1 1
+map_Kd trade_hut_plank.png

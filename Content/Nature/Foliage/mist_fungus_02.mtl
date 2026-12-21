@@ -1,0 +1,4 @@
+# mist_fungus_02: materials ending in _cutout are alpha-tested
+newmtl palette
+Kd 1 1 1
+map_Kd mist_fungus_02_palette.png

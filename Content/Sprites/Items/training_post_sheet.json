@@ -1,0 +1,36 @@
+{
+  "cell_width": 128,
+  "cell_height": 128,
+  "world_height_m": 1.2,
+  "directions": 1,
+  "view_pitch_deg": 35,
+  "animations": [
+    {
+      "name": "intact",
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "cracked",
+      "row": 1,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "broken",
+      "row": 2,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    }
+  ]
+}

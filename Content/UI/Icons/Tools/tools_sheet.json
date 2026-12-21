@@ -1,0 +1,21 @@
+{
+  "cell_width": 64,
+  "cell_height": 64,
+  "icons": [
+    {
+      "id": "smoke_gourd",
+      "col": 0,
+      "row": 0
+    },
+    {
+      "id": "copaiba_lantern",
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": "rift_amulet",
+      "col": 2,
+      "row": 0
+    }
+  ]
+}

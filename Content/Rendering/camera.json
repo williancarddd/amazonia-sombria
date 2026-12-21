@@ -1,0 +1,10 @@
+{
+  "pitch_deg": 40.0,
+  "yaw_deg": 0.0,
+  "distance_m": 23.0,
+  "min_distance_m": 10.5,
+  "fov_deg": 42.0,
+  "follow_k": 8.5,
+  "look_ahead_m": 1.4,
+  "billboard_tilt_fraction": 0.5
+}

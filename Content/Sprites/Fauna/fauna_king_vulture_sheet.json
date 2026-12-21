@@ -1,0 +1,36 @@
+{
+  "cell_width": 128,
+  "cell_height": 128,
+  "world_height_m": 1.9,
+  "directions": 1,
+  "view_pitch_deg": 40,
+  "animations": [
+    {
+      "name": "circle",
+      "row": 0,
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "perched_feed",
+      "row": 1,
+      "frames": 4,
+      "fps": 4,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "takeoff",
+      "row": 2,
+      "frames": 6,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "canvas_width": 1536,
+  "canvas_height": 864,
+  "crossfade_s": 1.2,
+  "scenes": [
+    {
+      "file": "prologue_1_house.png",
+      "duration_s": 18,
+      "zoom": [
+        1.04,
+        1.12
+      ],
+      "pan": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -0.04,
+          -0.02
+        ]
+      ],
+      "fallback": [
+        [
+          52,
+          30,
+          44
+        ],
+        [
+          12,
+          16,
+          14
+        ]
+      ],
+      "lights": [
+        {
+          "x": 370,
+          "y": 350,
+          "radius": 150,
+          "color": [
+            255,
+            168,
+            80
+          ],
+          "intensity": 0.3,
+          "flicker": 0.35
+        },
+        {
+          "x": 710,
+          "y": 320,
+          "radius": 90,
+          "color": [
+            255,
+            176,
+            90
+          ],
+          "intensity": 0.22,
+          "flicker": 0.25
+        }
+      ],
+      "mist": {
+        "intensity": 0.05,
+        "y": [
+          600,
+          700
+        ],
+        "speed": 6
+      },
+      "fireflies": 14,
+      "ambience": [
+        {
+          "cue": "amb.birds.roost",
+          "volume": 0.55
+        },
+        {
+          "cue": "amb.crickets",
+          "volume": 0.45
+        }
+      ],
+      "silence_cut": false,
+      "ambience_delay_s": 0
+    },
+    {
+      "file": "prologue_2_igarape.png",
+      "duration_s": 18,
+      "zoom": [
+        1.03,
+        1.14
+      ],
+      "pan": [
+        [
+          0.02,
+          0.0
+        ],
+        [
+          -0.08,
+          -0.02
+        ]
+      ],
+      "fallback": [
+        [
+          10,
+          16,
+          26
+        ],
+        [
+          4,
+          8,
+          10
+        ]
+      ],
+      "lights": [
+        {
+          "x": 1110,
+          "y": 420,
+          "radius": 120,
+          "color": [
+            170,
+            196,
+            220
+          ],
+          "intensity": 0.1,
+          "flicker": 0.6
+        }
+      ],
+      "mist": {
+        "intensity": 0.16,
+        "y": [
+          560,
+          760
+        ],
+        "speed": 10
+      },
+      "fireflies": 0,
+      "ambience": [
+        {
+          "cue": "amb.water.bank",
+          "volume": 0.22
+        },
+        {
+          "cue": "amb.dusk.silence",
+          "volume": 0.58
+        }
+      ],
+      "silence_cut": true,
+      "ambience_delay_s": 2.5
+    },
+    {
+      "file": "prologue_3_trail.png",
+      "duration_s": 18,
+      "zoom": [
+        1.05,
+        1.12
+      ],
+      "pan": [
+        [
+          -0.04,
+          0.0
+        ],
+        [
+          0.04,
+          -0.02
+        ]
+      ],
+      "fallback": [
+        [
+          96,
+          86,
+          64
+        ],
+        [
+          18,
+          22,
+          16
+        ]
+      ],
+      "lights": [
+        {
+          "x": 1250,
+          "y": 90,
+          "radius": 260,
+          "color": [
+            255,
+            214,
+            140
+          ],
+          "intensity": 0.12,
+          "flicker": 0.1
+        }
+      ],
+      "mist": {
+        "intensity": 0.09,
+        "y": [
+          480,
+          680
+        ],
+        "speed": 5
+      },
+      "fireflies": 0,
+      "ambience": [
+        {
+          "cue": "amb.wind",
+          "volume": 0.3
+        },
+        {
+          "cue": "amb.birds.roost",
+          "volume": 0.18
+        }
+      ],
+      "silence_cut": false,
+      "ambience_delay_s": 1.0
+    }
+  ]
+}

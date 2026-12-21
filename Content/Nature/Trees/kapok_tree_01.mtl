@@ -1,0 +1,8 @@
+# kapok_tree_01: materials ending in _cutout are alpha-tested
+newmtl kapok_bark
+Kd 1 1 1
+map_Kd kapok_tree_01_bark.png
+
+newmtl kapok_leaf_cutout
+Kd 1 1 1
+map_Kd kapok_tree_01_leaf_cutout.png

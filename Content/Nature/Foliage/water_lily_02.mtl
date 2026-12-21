@@ -1,0 +1,4 @@
+# water_lily_02: materials ending in _cutout are alpha-tested
+newmtl palette
+Kd 1 1 1
+map_Kd water_lily_02_palette.png

@@ -1,0 +1,46 @@
+{
+  "cell_width": 64,
+  "cell_height": 64,
+  "sprites": [
+    {
+      "id": "puff",
+      "col": 0,
+      "row": 0
+    },
+    {
+      "id": "spark",
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": "leaf",
+      "col": 2,
+      "row": 0
+    },
+    {
+      "id": "shard",
+      "col": 3,
+      "row": 0
+    },
+    {
+      "id": "ring",
+      "col": 0,
+      "row": 1
+    },
+    {
+      "id": "star_flash",
+      "col": 1,
+      "row": 1
+    },
+    {
+      "id": "mote",
+      "col": 2,
+      "row": 1
+    },
+    {
+      "id": "petal",
+      "col": 3,
+      "row": 1
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "cell_width": 192,
+  "cell_height": 192,
+  "world_height_m": 1.75,
+  "directions": 8,
+  "view_pitch_deg": 35.0,
+  "ground_offset_px": 14,
+  "layer": "outfit",
+  "animations": [
+    {
+      "name": "attack_swing_s",
+      "row": 0,
+      "col": 0,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_swing_se",
+      "row": 0,
+      "col": 6,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_swing_e",
+      "row": 1,
+      "col": 0,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_swing_ne",
+      "row": 1,
+      "col": 6,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_swing_n",
+      "row": 2,
+      "col": 0,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_thrust_s",
+      "row": 2,
+      "col": 6,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_thrust_se",
+      "row": 3,
+      "col": 0,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_thrust_e",
+      "row": 3,
+      "col": 6,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_thrust_ne",
+      "row": 4,
+      "col": 0,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_thrust_n",
+      "row": 4,
+      "col": 6,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_claws_s",
+      "row": 5,
+      "col": 0,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_claws_se",
+      "row": 5,
+      "col": 6,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_claws_e",
+      "row": 6,
+      "col": 0,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_claws_ne",
+      "row": 6,
+      "col": 6,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_claws_n",
+      "row": 7,
+      "col": 0,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_blowgun_s",
+      "row": 7,
+      "col": 6,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_blowgun_se",
+      "row": 8,
+      "col": 0,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_blowgun_e",
+      "row": 8,
+      "col": 6,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_blowgun_ne",
+      "row": 9,
+      "col": 0,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_blowgun_n",
+      "row": 9,
+      "col": 6,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "cast_s",
+      "row": 10,
+      "col": 0,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "cast_se",
+      "row": 10,
+      "col": 6,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "cast_e",
+      "row": 11,
+      "col": 0,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "cast_ne",
+      "row": 11,
+      "col": 6,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "cast_n",
+      "row": 12,
+      "col": 0,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_point_s",
+      "row": 12,
+      "col": 6,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_point_se",
+      "row": 13,
+      "col": 0,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_point_e",
+      "row": 13,
+      "col": 6,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_point_ne",
+      "row": 14,
+      "col": 0,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_point_n",
+      "row": 14,
+      "col": 6,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    }
+  ],
+  "item_id": "fiber_cloak"
+}

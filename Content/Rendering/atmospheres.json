@@ -1,0 +1,69 @@
+{
+  "smoothing_s": 1.2,
+  "presets": {
+    "default": {
+      "fog_tint": [1.0, 1.0, 1.0],
+      "sun_tint": [1.0, 1.0, 1.0],
+      "ambient_tint": [1.0, 1.0, 1.0],
+      "fog_distance_mult": 1.0,
+      "bed_day_cue": "amb.forest",
+      "bed_night_cue": "amb.crickets"
+    },
+    "clearing": {
+      "fog_tint": [1.0, 1.0, 0.98],
+      "sun_tint": [1.0, 0.99, 0.95],
+      "ambient_tint": [1.0, 1.0, 0.98],
+      "fog_distance_mult": 1.08,
+      "bed_day_cue": "amb.forest",
+      "bed_night_cue": "amb.crickets"
+    },
+    "riverbank": {
+      "fog_tint": [0.9, 0.95, 0.95],
+      "sun_tint": [0.9, 0.93, 0.94],
+      "ambient_tint": [0.9, 0.95, 0.97],
+      "fog_distance_mult": 0.88,
+      "bed_day_cue": "amb.forest",
+      "bed_night_cue": "amb.crickets"
+    },
+    "thicket": {
+      "fog_tint": [0.74, 0.82, 0.76],
+      "sun_tint": [0.7, 0.78, 0.7],
+      "ambient_tint": [0.74, 0.84, 0.78],
+      "fog_distance_mult": 0.62,
+      "bed_day_cue": "amb.forest",
+      "bed_night_cue": "amb.crickets"
+    },
+    "quarry": {
+      "fog_tint": [0.84, 0.88, 0.94],
+      "sun_tint": [0.84, 0.87, 0.92],
+      "ambient_tint": [0.84, 0.88, 0.95],
+      "fog_distance_mult": 0.95,
+      "bed_day_cue": "amb.wind",
+      "bed_night_cue": "amb.crickets"
+    },
+    "igapo": {
+      "fog_tint": [0.66, 0.82, 0.74],
+      "sun_tint": [0.62, 0.74, 0.68],
+      "ambient_tint": [0.68, 0.84, 0.78],
+      "fog_distance_mult": 0.46,
+      "bed_day_cue": "amb.jungle.storm",
+      "bed_night_cue": "amb.jungle.storm"
+    },
+    "ancients_edge": {
+      "fog_tint": [0.8, 0.76, 0.74],
+      "sun_tint": [0.74, 0.7, 0.7],
+      "ambient_tint": [0.78, 0.75, 0.76],
+      "fog_distance_mult": 0.6,
+      "bed_day_cue": "amb.crater.drone",
+      "bed_night_cue": "amb.crater.drone"
+    },
+    "crater": {
+      "fog_tint": [0.6, 0.58, 0.72],
+      "sun_tint": [0.52, 0.5, 0.62],
+      "ambient_tint": [0.58, 0.56, 0.7],
+      "fog_distance_mult": 0.4,
+      "bed_day_cue": "amb.crater.drone",
+      "bed_night_cue": "amb.crater.drone"
+    }
+  }
+}

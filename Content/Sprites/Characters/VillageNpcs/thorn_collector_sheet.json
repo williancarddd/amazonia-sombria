@@ -1,0 +1,144 @@
+{
+  "cell_width": 128,
+  "cell_height": 128,
+  "world_height_m": 1.68,
+  "directions": 4,
+  "view_pitch_deg": 40,
+  "animations": [
+    {
+      "name": "idle_s",
+      "row": 0,
+      "frames": 4,
+      "fps": 6.0,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "idle_e",
+      "row": 1,
+      "frames": 4,
+      "fps": 6.0,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "idle_n",
+      "row": 2,
+      "frames": 4,
+      "fps": 6.0,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "talk_s",
+      "row": 3,
+      "frames": 4,
+      "fps": 8.0,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "talk_e",
+      "row": 4,
+      "frames": 4,
+      "fps": 8.0,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "talk_n",
+      "row": 5,
+      "frames": 4,
+      "fps": 8.0,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "walk_s",
+      "row": 6,
+      "frames": 4,
+      "fps": 8.0,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "walk_e",
+      "row": 7,
+      "frames": 4,
+      "fps": 8.0,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "walk_n",
+      "row": 8,
+      "frames": 4,
+      "fps": 8.0,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "hurt_s",
+      "row": 9,
+      "frames": 4,
+      "fps": 8.0,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "hurt_e",
+      "row": 10,
+      "frames": 4,
+      "fps": 8.0,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "hurt_n",
+      "row": 11,
+      "frames": 4,
+      "fps": 8.0,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "death_s",
+      "row": 12,
+      "frames": 4,
+      "fps": 6.0,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "death_e",
+      "row": 13,
+      "frames": 4,
+      "fps": 6.0,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "death_n",
+      "row": 14,
+      "frames": 4,
+      "fps": 6.0,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    }
+  ]
+}

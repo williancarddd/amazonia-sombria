@@ -1,0 +1,93 @@
+{
+    "columns": 7,
+    "image": "ground_materials.png",
+    "imageheight": 32,
+    "imagewidth": 224,
+    "margin": 0,
+    "name": "ground_materials",
+    "spacing": 0,
+    "tilecount": 7,
+    "tileheight": 32,
+    "tilewidth": 32,
+    "type": "tileset",
+    "version": "1.10",
+    "tiles": [
+        {
+            "id": 0,
+            "properties": [
+                {
+                    "name": "material_id",
+                    "propertyType": "GroundMaterial",
+                    "type": "string",
+                    "value": "forest_floor"
+                }
+            ]
+        },
+        {
+            "id": 1,
+            "properties": [
+                {
+                    "name": "material_id",
+                    "propertyType": "GroundMaterial",
+                    "type": "string",
+                    "value": "igapo_mud"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "properties": [
+                {
+                    "name": "material_id",
+                    "propertyType": "GroundMaterial",
+                    "type": "string",
+                    "value": "quarry_stone"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "properties": [
+                {
+                    "name": "material_id",
+                    "propertyType": "GroundMaterial",
+                    "type": "string",
+                    "value": "crater_ash"
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "properties": [
+                {
+                    "name": "material_id",
+                    "propertyType": "GroundMaterial",
+                    "type": "string",
+                    "value": "grass"
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "properties": [
+                {
+                    "name": "material_id",
+                    "propertyType": "GroundMaterial",
+                    "type": "string",
+                    "value": "riverbed"
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "properties": [
+                {
+                    "name": "material_id",
+                    "propertyType": "GroundMaterial",
+                    "type": "string",
+                    "value": "trail_dirt"
+                }
+            ]
+        }
+    ]
+}

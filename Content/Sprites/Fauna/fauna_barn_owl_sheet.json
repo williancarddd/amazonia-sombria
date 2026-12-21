@@ -1,0 +1,36 @@
+{
+  "cell_width": 128,
+  "cell_height": 128,
+  "world_height_m": 0.72,
+  "directions": 1,
+  "view_pitch_deg": 40,
+  "animations": [
+    {
+      "name": "idle",
+      "row": 0,
+      "frames": 4,
+      "fps": 4,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "head_turn",
+      "row": 1,
+      "frames": 4,
+      "fps": 3,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "fly_away",
+      "row": 2,
+      "frames": 6,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    }
+  ]
+}

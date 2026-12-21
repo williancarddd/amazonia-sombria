@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>AmazoniaSombria.Core</RootNamespace>
+    <AssemblyName>AmazoniaSombria.Core</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Only math types (Vector2/3/4, Matrix, BoundingBox, Ray, MathHelper) may be used in Core (I-1). -->
+    <PackageReference Include="MonoGame.Framework.DesktopGL" />
+  </ItemGroup>
+</Project>

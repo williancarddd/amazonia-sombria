@@ -1,0 +1,24 @@
+bin/
+obj/
+.impeccable/
+__pycache__/
+settings.json
+*.user
+.DS_Store
+
+# Generated content DB (tools/DataBuilder) is versioned so a fresh clone runs; only SQLite side files are ignored.
+Content/Data/game_data.db-*
+
+# Local reference material (mockups) — not a game asset
+referencia hud/
+
+# Raw art and Tiled authoring sources live in content-src/ and are versioned in Git (D23).
+# Only per-user Tiled editor session state (open files, zoom) is ignored.
+*.tiled-session
+
+
+# Blender auto-backups
+*.blend1
+
+# Local publish output
+dist/

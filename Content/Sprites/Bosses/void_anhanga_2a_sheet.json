@@ -1,0 +1,90 @@
+{
+  "cell_width": 512,
+  "cell_height": 512,
+  "world_height_m": 8.0,
+  "directions": 1,
+  "view_pitch_deg": 40,
+  "animations": [
+    {
+      "name": "idle",
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "patrol",
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "alert",
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "hurt",
+      "row": 0,
+      "frames": 2,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "jaguar_shadow_morph",
+      "row": 1,
+      "frames": 8,
+      "fps": 10,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "faceless_mother_morph",
+      "row": 2,
+      "frames": 8,
+      "fps": 10,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "cloaked_man_morph",
+      "row": 3,
+      "frames": 8,
+      "fps": 10,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "form_break",
+      "row": 4,
+      "frames": 6,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "death",
+      "row": 4,
+      "frames": 6,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    }
+  ]
+}

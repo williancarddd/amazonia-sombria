@@ -1,0 +1,144 @@
+{
+  "cell_width": 128,
+  "cell_height": 128,
+  "world_height_m": 0.9,
+  "directions": 8,
+  "view_pitch_deg": 40,
+  "animations": [
+    {
+      "name": "idle_s",
+      "row": 0,
+      "frames": 4,
+      "fps": 5,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "idle_se",
+      "row": 1,
+      "frames": 4,
+      "fps": 5,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "idle_e",
+      "row": 2,
+      "frames": 4,
+      "fps": 5,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "idle_ne",
+      "row": 3,
+      "frames": 4,
+      "fps": 5,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "idle_n",
+      "row": 4,
+      "frames": 4,
+      "fps": 5,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "walk_s",
+      "row": 5,
+      "frames": 6,
+      "fps": 7,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "walk_se",
+      "row": 6,
+      "frames": 6,
+      "fps": 7,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "walk_e",
+      "row": 7,
+      "frames": 6,
+      "fps": 7,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "walk_ne",
+      "row": 8,
+      "frames": 6,
+      "fps": 7,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "walk_n",
+      "row": 9,
+      "frames": 6,
+      "fps": 7,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "flee_s",
+      "row": 10,
+      "frames": 6,
+      "fps": 12,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "flee_se",
+      "row": 11,
+      "frames": 6,
+      "fps": 12,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "flee_e",
+      "row": 12,
+      "frames": 6,
+      "fps": 12,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "flee_ne",
+      "row": 13,
+      "frames": 6,
+      "fps": 12,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "flee_n",
+      "row": 14,
+      "frames": 6,
+      "fps": 12,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>AmazoniaSombria.Infrastructure</RootNamespace>
+    <AssemblyName>AmazoniaSombria.Infrastructure</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AmazoniaSombria.Core\AmazoniaSombria.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" />
+    <PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" />
+    <PackageReference Include="DotTiled" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- D8/V32: the single schema file is compiled in; its Part 2 is the runtime save schema (SchemaBootstrap). -->
+    <EmbeddedResource Include="..\..\docs\database_schema.sql" Link="Sqlite\database_schema.sql" LogicalName="AmazoniaSombria.Infrastructure.Sqlite.database_schema.sql" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="AmazoniaSombria.Infrastructure.Tests" />
+  </ItemGroup>
+</Project>

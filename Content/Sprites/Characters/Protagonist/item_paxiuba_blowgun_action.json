@@ -1,0 +1,163 @@
+{
+  "cell_width": 192,
+  "cell_height": 192,
+  "world_height_m": 1.75,
+  "directions": 8,
+  "view_pitch_deg": 35.0,
+  "ground_offset_px": 14,
+  "layer": "weapon",
+  "animations": [
+    {
+      "name": "cast_s",
+      "row": 0,
+      "col": 0,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "cast_se",
+      "row": 0,
+      "col": 6,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "cast_e",
+      "row": 1,
+      "col": 0,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "cast_ne",
+      "row": 1,
+      "col": 6,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "cast_n",
+      "row": 2,
+      "col": 0,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_blowgun_s",
+      "row": 2,
+      "col": 6,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_blowgun_se",
+      "row": 3,
+      "col": 0,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_blowgun_e",
+      "row": 3,
+      "col": 6,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_blowgun_ne",
+      "row": 4,
+      "col": 0,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "attack_blowgun_n",
+      "row": 4,
+      "col": 6,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    }
+  ],
+  "item_id": "paxiuba_blowgun",
+  "attack_style": "blowgun"
+}

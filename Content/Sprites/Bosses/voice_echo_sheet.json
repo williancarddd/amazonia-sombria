@@ -1,0 +1,68 @@
+{
+  "cell_width": 256,
+  "cell_height": 256,
+  "world_height_m": 3.5,
+  "directions": 1,
+  "view_pitch_deg": 40,
+  "animations": [
+    {
+      "name": "idle",
+      "row": 0,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "patrol",
+      "row": 1,
+      "frames": 6,
+      "fps": 8,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "alert",
+      "row": 2,
+      "frames": 6,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "attack",
+      "row": 3,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": [
+        {
+          "frame": 3,
+          "name": "impact"
+        }
+      ]
+    },
+    {
+      "name": "hurt",
+      "row": 4,
+      "frames": 2,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "death",
+      "row": 5,
+      "frames": 8,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    }
+  ]
+}

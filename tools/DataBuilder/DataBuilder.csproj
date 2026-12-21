@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>AmazoniaSombria.DataBuilder</RootNamespace>
+    <AssemblyName>DataBuilder</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\AmazoniaSombria.Infrastructure\AmazoniaSombria.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

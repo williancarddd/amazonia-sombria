@@ -1,0 +1,8 @@
+# acai_palm_02: materials ending in _cutout are alpha-tested
+newmtl PalmTrunk
+Kd 1 1 1
+map_Kd acai_palm_bark.png
+
+newmtl PalmLeaf_cutout
+Kd 1 1 1
+map_Kd acai_palm_leaf_cutout.png

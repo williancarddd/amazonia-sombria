@@ -1,0 +1,46 @@
+{
+  "cell_width": 64,
+  "cell_height": 64,
+  "icons": [
+    {
+      "id": "bone_vine_amulet",
+      "col": 0,
+      "row": 0
+    },
+    {
+      "id": "clue_m3_amulet",
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": "yara_necklace",
+      "col": 2,
+      "row": 0
+    },
+    {
+      "id": "clue_m2_camp",
+      "col": 3,
+      "row": 0
+    },
+    {
+      "id": "fear_voice_echo",
+      "col": 0,
+      "row": 1
+    },
+    {
+      "id": "clue_m5_weapons",
+      "col": 1,
+      "row": 1
+    },
+    {
+      "id": "clue_m7_tree",
+      "col": 2,
+      "row": 1
+    },
+    {
+      "id": "hunter_tracks_bundle",
+      "col": 3,
+      "row": 1
+    }
+  ]
+}

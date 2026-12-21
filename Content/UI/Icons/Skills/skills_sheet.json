@@ -1,0 +1,431 @@
+{
+  "cell_width": 64,
+  "cell_height": 64,
+  "icons": [
+    {
+      "id": "basalt_stomp",
+      "col": 0,
+      "row": 0
+    },
+    {
+      "id": "ridge_fissure",
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": "rock_shell",
+      "col": 2,
+      "row": 0
+    },
+    {
+      "id": "slab_rain",
+      "col": 3,
+      "row": 0
+    },
+    {
+      "id": "seismic_rupture",
+      "col": 4,
+      "row": 0
+    },
+    {
+      "id": "deep_stomp",
+      "col": 5,
+      "row": 0
+    },
+    {
+      "id": "crushing_stomp",
+      "col": 6,
+      "row": 0
+    },
+    {
+      "id": "shard_burst",
+      "col": 7,
+      "row": 0
+    },
+    {
+      "id": "living_basalt",
+      "col": 8,
+      "row": 0
+    },
+    {
+      "id": "thick_vein",
+      "col": 9,
+      "row": 0
+    },
+    {
+      "id": "quick_vein",
+      "col": 10,
+      "row": 0
+    },
+    {
+      "id": "patient_rock",
+      "col": 11,
+      "row": 0
+    },
+    {
+      "id": "landslide",
+      "col": 12,
+      "row": 0
+    },
+    {
+      "id": "ridge_weight",
+      "col": 13,
+      "row": 0
+    },
+    {
+      "id": "unyielding_ridge",
+      "col": 14,
+      "row": 0
+    },
+    {
+      "id": "gift_stone_wave",
+      "col": 15,
+      "row": 0
+    },
+    {
+      "id": "mastery_stone_heart",
+      "col": 16,
+      "row": 0
+    },
+    {
+      "id": "flood_mire",
+      "col": 0,
+      "row": 1
+    },
+    {
+      "id": "ebb_whirl",
+      "col": 1,
+      "row": 1
+    },
+    {
+      "id": "storm_crack",
+      "col": 2,
+      "row": 1
+    },
+    {
+      "id": "blinding_mist",
+      "col": 3,
+      "row": 1
+    },
+    {
+      "id": "wind_cut",
+      "col": 4,
+      "row": 1
+    },
+    {
+      "id": "deep_mire",
+      "col": 5,
+      "row": 1
+    },
+    {
+      "id": "wide_mire",
+      "col": 6,
+      "row": 1
+    },
+    {
+      "id": "torrent",
+      "col": 7,
+      "row": 1
+    },
+    {
+      "id": "lingering_mist",
+      "col": 8,
+      "row": 1
+    },
+    {
+      "id": "strong_ebb",
+      "col": 9,
+      "row": 1
+    },
+    {
+      "id": "quick_ebb",
+      "col": 10,
+      "row": 1
+    },
+    {
+      "id": "flood_sap",
+      "col": 11,
+      "row": 1
+    },
+    {
+      "id": "great_flood",
+      "col": 12,
+      "row": 1
+    },
+    {
+      "id": "storm_eye",
+      "col": 13,
+      "row": 1
+    },
+    {
+      "id": "seasons_wheel",
+      "col": 14,
+      "row": 1
+    },
+    {
+      "id": "gift_seasons_gust",
+      "col": 15,
+      "row": 1
+    },
+    {
+      "id": "mastery_seasons_cycle",
+      "col": 16,
+      "row": 1
+    },
+    {
+      "id": "thorn_burst",
+      "col": 0,
+      "row": 2
+    },
+    {
+      "id": "timbo_dart",
+      "col": 1,
+      "row": 2
+    },
+    {
+      "id": "snap_seed",
+      "col": 2,
+      "row": 2
+    },
+    {
+      "id": "vine_whip",
+      "col": 3,
+      "row": 2
+    },
+    {
+      "id": "nettle_rain",
+      "col": 4,
+      "row": 2
+    },
+    {
+      "id": "cutting_burst",
+      "col": 5,
+      "row": 2
+    },
+    {
+      "id": "light_burst",
+      "col": 6,
+      "row": 2
+    },
+    {
+      "id": "tucum_spine",
+      "col": 7,
+      "row": 2
+    },
+    {
+      "id": "timbo_tip",
+      "col": 8,
+      "row": 2
+    },
+    {
+      "id": "sticky_sap",
+      "col": 9,
+      "row": 2
+    },
+    {
+      "id": "quick_sprout",
+      "col": 10,
+      "row": 2
+    },
+    {
+      "id": "held_sap",
+      "col": 11,
+      "row": 2
+    },
+    {
+      "id": "acid_sap_shot",
+      "col": 12,
+      "row": 2
+    },
+    {
+      "id": "true_thorn",
+      "col": 13,
+      "row": 2
+    },
+    {
+      "id": "thorn_trail",
+      "col": 14,
+      "row": 2
+    },
+    {
+      "id": "gift_flora_barbs",
+      "col": 15,
+      "row": 2
+    },
+    {
+      "id": "mastery_flora_venom",
+      "col": 16,
+      "row": 2
+    },
+    {
+      "id": "ash_veil",
+      "col": 0,
+      "row": 3
+    },
+    {
+      "id": "whisper_blade",
+      "col": 1,
+      "row": 3
+    },
+    {
+      "id": "grave_mark",
+      "col": 2,
+      "row": 3
+    },
+    {
+      "id": "shadowless_step",
+      "col": 3,
+      "row": 3
+    },
+    {
+      "id": "death_echo",
+      "col": 4,
+      "row": 3
+    },
+    {
+      "id": "frozen_blade",
+      "col": 5,
+      "row": 3
+    },
+    {
+      "id": "long_blade",
+      "col": 6,
+      "row": 3
+    },
+    {
+      "id": "bound_soul",
+      "col": 7,
+      "row": 3
+    },
+    {
+      "id": "cold_echo",
+      "col": 8,
+      "row": 3
+    },
+    {
+      "id": "deep_veil",
+      "col": 9,
+      "row": 3
+    },
+    {
+      "id": "quick_veil",
+      "col": 10,
+      "row": 3
+    },
+    {
+      "id": "shadow_edge",
+      "col": 11,
+      "row": 3
+    },
+    {
+      "id": "cold_cut",
+      "col": 12,
+      "row": 3
+    },
+    {
+      "id": "last_whisper",
+      "col": 13,
+      "row": 3
+    },
+    {
+      "id": "dark_step",
+      "col": 14,
+      "row": 3
+    },
+    {
+      "id": "gift_dead_veil",
+      "col": 15,
+      "row": 3
+    },
+    {
+      "id": "mastery_dead_silence",
+      "col": 16,
+      "row": 3
+    },
+    {
+      "id": "jaguar_pounce",
+      "col": 0,
+      "row": 4
+    },
+    {
+      "id": "serpent_evasion",
+      "col": 1,
+      "row": 4
+    },
+    {
+      "id": "harpia_swoop",
+      "col": 2,
+      "row": 4
+    },
+    {
+      "id": "hunter_scent",
+      "col": 3,
+      "row": 4
+    },
+    {
+      "id": "canopy_leap",
+      "col": 4,
+      "row": 4
+    },
+    {
+      "id": "true_pounce",
+      "col": 5,
+      "row": 4
+    },
+    {
+      "id": "quick_pounce",
+      "col": 6,
+      "row": 4
+    },
+    {
+      "id": "anaconda_coil",
+      "col": 7,
+      "row": 4
+    },
+    {
+      "id": "wide_claws",
+      "col": 8,
+      "row": 4
+    },
+    {
+      "id": "serpent_skin",
+      "col": 9,
+      "row": 4
+    },
+    {
+      "id": "quick_scent",
+      "col": 10,
+      "row": 4
+    },
+    {
+      "id": "open_claws",
+      "col": 11,
+      "row": 4
+    },
+    {
+      "id": "otter_hunt",
+      "col": 12,
+      "row": 4
+    },
+    {
+      "id": "jaguar_heart",
+      "col": 13,
+      "row": 4
+    },
+    {
+      "id": "tanned_hide",
+      "col": 14,
+      "row": 4
+    },
+    {
+      "id": "gift_animals_pounce",
+      "col": 15,
+      "row": 4
+    },
+    {
+      "id": "mastery_animals_instinct",
+      "col": 16,
+      "row": 4
+    }
+  ]
+}

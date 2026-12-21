@@ -1,0 +1,3 @@
+newmtl fear_trace_body
+Kd 1.000 1.000 1.000
+map_Kd fear_trace_body.png

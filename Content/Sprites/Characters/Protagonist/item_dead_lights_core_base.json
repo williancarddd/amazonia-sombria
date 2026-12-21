@@ -1,0 +1,262 @@
+{
+  "cell_width": 128,
+  "cell_height": 128,
+  "world_height_m": 1.75,
+  "directions": 8,
+  "view_pitch_deg": 35.0,
+  "ground_offset_px": 14,
+  "layer": "talisman",
+  "animations": [
+    {
+      "name": "idle_s",
+      "row": 0,
+      "col": 0,
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "idle_se",
+      "row": 0,
+      "col": 4,
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "idle_e",
+      "row": 0,
+      "col": 8,
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "idle_ne",
+      "row": 1,
+      "col": 0,
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "idle_n",
+      "row": 1,
+      "col": 4,
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "run_s",
+      "row": 2,
+      "col": 0,
+      "frames": 6,
+      "fps": 10,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "run_se",
+      "row": 2,
+      "col": 6,
+      "frames": 6,
+      "fps": 10,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "run_e",
+      "row": 3,
+      "col": 0,
+      "frames": 6,
+      "fps": 10,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "run_ne",
+      "row": 3,
+      "col": 6,
+      "frames": 6,
+      "fps": 10,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "run_n",
+      "row": 4,
+      "col": 0,
+      "frames": 6,
+      "fps": 10,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "dodge_s",
+      "row": 4,
+      "col": 6,
+      "frames": 4,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "dodge_se",
+      "row": 5,
+      "col": 0,
+      "frames": 4,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "dodge_e",
+      "row": 5,
+      "col": 4,
+      "frames": 4,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "dodge_ne",
+      "row": 5,
+      "col": 8,
+      "frames": 4,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "dodge_n",
+      "row": 6,
+      "col": 0,
+      "frames": 4,
+      "fps": 12,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "hurt_s",
+      "row": 6,
+      "col": 4,
+      "frames": 2,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "hurt_se",
+      "row": 6,
+      "col": 6,
+      "frames": 2,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "hurt_e",
+      "row": 6,
+      "col": 8,
+      "frames": 2,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "hurt_ne",
+      "row": 6,
+      "col": 10,
+      "frames": 2,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "hurt_n",
+      "row": 7,
+      "col": 0,
+      "frames": 2,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "death_s",
+      "row": 7,
+      "col": 2,
+      "frames": 6,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "death_se",
+      "row": 8,
+      "col": 0,
+      "frames": 6,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "death_e",
+      "row": 8,
+      "col": 6,
+      "frames": 6,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "death_ne",
+      "row": 9,
+      "col": 0,
+      "frames": 6,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "death_n",
+      "row": 9,
+      "col": 6,
+      "frames": 6,
+      "fps": 8,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    }
+  ],
+  "item_id": "dead_lights_core"
+}

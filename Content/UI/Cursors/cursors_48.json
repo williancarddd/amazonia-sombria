@@ -1,0 +1,60 @@
+{
+  "cell_width": 48,
+  "cell_height": 48,
+  "icons": [
+    {
+      "id": "default",
+      "col": 0,
+      "row": 0,
+      "hotspot": [
+        0.0213,
+        0.0213
+      ]
+    },
+    {
+      "id": "hover",
+      "col": 1,
+      "row": 0,
+      "hotspot": [
+        0.0213,
+        0.0213
+      ]
+    },
+    {
+      "id": "pressed",
+      "col": 2,
+      "row": 0,
+      "hotspot": [
+        0.0213,
+        0.0213
+      ]
+    },
+    {
+      "id": "blocked",
+      "col": 3,
+      "row": 0,
+      "hotspot": [
+        0.0213,
+        0.0213
+      ]
+    },
+    {
+      "id": "interact",
+      "col": 4,
+      "row": 0,
+      "hotspot": [
+        0.4043,
+        0.0213
+      ]
+    },
+    {
+      "id": "attack",
+      "col": 5,
+      "row": 0,
+      "hotspot": [
+        0.5106,
+        0.5106
+      ]
+    }
+  ]
+}

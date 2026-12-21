@@ -1,0 +1,27 @@
+{
+  "cell_width": 128,
+  "cell_height": 128,
+  "world_height_m": 2.0,
+  "directions": 1,
+  "view_pitch_deg": 40,
+  "animations": [
+    {
+      "name": "glide",
+      "row": 0,
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "flap",
+      "row": 1,
+      "frames": 6,
+      "fps": 10,
+      "loop": true,
+      "flip_x": false,
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "prop_habitats": [
+    { "prop_asset_id": "nat_kapok_tree", "radius_m": 5.2, "count": 8 },
+    { "prop_asset_id": "nat_brazil_nut_tree", "radius_m": 4.2, "count": 6 }
+  ]
+}

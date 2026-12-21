@@ -1,0 +1,4 @@
+# vine_bridge: materials ending in _cutout are alpha-tested
+newmtl palette
+Kd 1 1 1
+map_Kd vine_bridge_palette.png

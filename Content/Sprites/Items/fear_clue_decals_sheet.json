@@ -1,0 +1,54 @@
+{
+  "cell_width": 128,
+  "cell_height": 128,
+  "world_height_m": 1.9,
+  "directions": 1,
+  "view_pitch_deg": 90,
+  "animations": [
+    {
+      "name": "claw_marks",
+      "row": 0,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "old_bones",
+      "row": 1,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "yara_necklace",
+      "row": 2,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "broken_jar",
+      "row": 3,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    },
+    {
+      "name": "rooted_body",
+      "row": 4,
+      "frames": 1,
+      "fps": 1.0,
+      "loop": false,
+      "flip_x": false,
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "cell_width": 156,
+  "cell_height": 156,
+  "columns": 8,
+  "rows": 8,
+  "source_width": 1254,
+  "source_height": 1254,
+  "sprites": [
+    {
+      "id": "smoke_gourd_01",
+      "col": 0,
+      "row": 0
+    },
+    {
+      "id": "smoke_gourd_02",
+      "col": 1,
+      "row": 0
+    },
+    {
+      "id": "smoke_gourd_03",
+      "col": 2,
+      "row": 0
+    },
+    {
+      "id": "smoke_gourd_04",
+      "col": 3,
+      "row": 0
+    },
+    {
+      "id": "smoke_gourd_05",
+      "col": 4,
+      "row": 0
+    },
+    {
+      "id": "smoke_gourd_06",
+      "col": 5,
+      "row": 0
+    },
+    {
+      "id": "smoke_gourd_07",
+      "col": 6,
+      "row": 0
+    },
+    {
+      "id": "smoke_gourd_08",
+      "col": 7,
+      "row": 0
+    },
+    {
+      "id": "canopy_lantern_halo_01",
+      "col": 0,
+      "row": 1
+    },
+    {
+      "id": "canopy_lantern_halo_02",
+      "col": 1,
+      "row": 1
+    },
+    {
+      "id": "canopy_lantern_halo_03",
+      "col": 2,
+      "row": 1
+    },
+    {
+      "id": "canopy_lantern_halo_04",
+      "col": 3,
+      "row": 1
+    },
+    {
+      "id": "cold_mist_01",
+      "col": 0,
+      "row": 2
+    },
+    {
+      "id": "cold_mist_02",
+      "col": 1,
+      "row": 2
+    },
+    {
+      "id": "cold_mist_03",
+      "col": 2,
+      "row": 2
+    },
+    {
+      "id": "cold_mist_04",
+      "col": 3,
+      "row": 2
+    },
+    {
+      "id": "cold_mist_05",
+      "col": 4,
+      "row": 2
+    },
+    {
+      "id": "cold_mist_06",
+      "col": 5,
+      "row": 2
+    },
+    {
+      "id": "dead_lights_pulse_01",
+      "col": 0,
+      "row": 3
+    },
+    {
+      "id": "dead_lights_pulse_02",
+      "col": 1,
+      "row": 3
+    },
+    {
+      "id": "dead_lights_pulse_03",
+      "col": 2,
+      "row": 3
+    },
+    {
+      "id": "dead_lights_pulse_04",
+      "col": 3,
+      "row": 3
+    },
+    {
+      "id": "dead_lights_pulse_05",
+      "col": 4,
+      "row": 3
+    },
+    {
+      "id": "dead_lights_pulse_06",
+      "col": 5,
+      "row": 3
+    },
+    {
+      "id": "dead_lights_beam_01",
+      "col": 0,
+      "row": 4
+    },
+    {
+      "id": "dead_lights_beam_02",
+      "col": 1,
+      "row": 4
+    },
+    {
+      "id": "dead_lights_beam_03",
+      "col": 2,
+      "row": 4
+    },
+    {
+      "id": "dead_lights_beam_04",
+      "col": 3,
+      "row": 4
+    },
+    {
+      "id": "dead_lights_beam_05",
+      "col": 4,
+      "row": 4
+    },
+    {
+      "id": "dead_lights_beam_06",
+      "col": 5,
+      "row": 4
+    },
+    {
+      "id": "ash_dissipation_01",
+      "col": 0,
+      "row": 5
+    },
+    {
+      "id": "ash_dissipation_02",
+      "col": 1,
+      "row": 5
+    },
+    {
+      "id": "ash_dissipation_03",
+      "col": 2,
+      "row": 5
+    },
+    {
+      "id": "ash_dissipation_04",
+      "col": 3,
+      "row": 5
+    },
+    {
+      "id": "ash_dissipation_05",
+      "col": 4,
+      "row": 5
+    },
+    {
+      "id": "ash_dissipation_06",
+      "col": 5,
+      "row": 5
+    },
+    {
+      "id": "ash_dissipation_07",
+      "col": 6,
+      "row": 5
+    },
+    {
+      "id": "ash_dissipation_08",
+      "col": 7,
+      "row": 5
+    },
+    {
+      "id": "escaping_flash_01",
+      "col": 0,
+      "row": 6
+    },
+    {
+      "id": "escaping_flash_02",
+      "col": 1,
+      "row": 6
+    },
+    {
+      "id": "escaping_flash_03",
+      "col": 2,
+      "row": 6
+    },
+    {
+      "id": "escaping_flash_04",
+      "col": 3,
+      "row": 6
+    },
+    {
+      "id": "escaping_flash_05",
+      "col": 4,
+      "row": 6
+    },
+    {
+      "id": "escaping_flash_06",
+      "col": 5,
+      "row": 6
+    },
+    {
+      "id": "white_firefly_01",
+      "col": 0,
+      "row": 7
+    },
+    {
+      "id": "white_firefly_02",
+      "col": 1,
+      "row": 7
+    },
+    {
+      "id": "white_firefly_03",
+      "col": 2,
+      "row": 7
+    },
+    {
+      "id": "white_firefly_04",
+      "col": 3,
+      "row": 7
+    },
+    {
+      "id": "toxic_sap_01",
+      "col": 4,
+      "row": 7
+    },
+    {
+      "id": "toxic_sap_02",
+      "col": 5,
+      "row": 7
+    },
+    {
+      "id": "toxic_sap_03",
+      "col": 6,
+      "row": 7
+    }
+  ],
+  "animations": [
+    {
+      "id": "smoke_gourd",
+      "frames": [
+        "smoke_gourd_01",
+        "smoke_gourd_02",
+        "smoke_gourd_03",
+        "smoke_gourd_04",
+        "smoke_gourd_05",
+        "smoke_gourd_06",
+        "smoke_gourd_07",
+        "smoke_gourd_08"
+      ],
+      "frames_per_second": 12,
+      "loop": false
+    },
+    {
+      "id": "canopy_lantern_halo",
+      "frames": [
+        "canopy_lantern_halo_01",
+        "canopy_lantern_halo_02",
+        "canopy_lantern_halo_03",
+        "canopy_lantern_halo_04"
+      ],
+      "frames_per_second": 5,
+      "loop": true
+    },
+    {
+      "id": "dead_lights_pulse",
+      "frames": [
+        "dead_lights_pulse_01",
+        "dead_lights_pulse_02",
+        "dead_lights_pulse_03",
+        "dead_lights_pulse_04",
+        "dead_lights_pulse_05",
+        "dead_lights_pulse_06"
+      ],
+      "frames_per_second": 6,
+      "loop": true
+    },
+    {
+      "id": "dead_lights_beam",
+      "frames": [
+        "dead_lights_beam_01",
+        "dead_lights_beam_02",
+        "dead_lights_beam_03",
+        "dead_lights_beam_04",
+        "dead_lights_beam_05",
+        "dead_lights_beam_06"
+      ],
+      "frames_per_second": 10,
+      "loop": false
+    },
+    {
+      "id": "ash_dissipation",
+      "frames": [
+        "ash_dissipation_01",
+        "ash_dissipation_02",
+        "ash_dissipation_03",
+        "ash_dissipation_04",
+        "ash_dissipation_05",
+        "ash_dissipation_06",
+        "ash_dissipation_07",
+        "ash_dissipation_08"
+      ],
+      "frames_per_second": 9,
+      "loop": false
+    },
+    {
+      "id": "escaping_flash",
+      "frames": [
+        "escaping_flash_01",
+        "escaping_flash_02",
+        "escaping_flash_03",
+        "escaping_flash_04",
+        "escaping_flash_05",
+        "escaping_flash_06"
+      ],
+      "frames_per_second": 14,
+      "loop": false
+    }
+  ],
+  "particle_sets": [
+    {
+      "id": "cold_mist",
+      "sprites": [
+        "cold_mist_01",
+        "cold_mist_02",
+        "cold_mist_03",
+        "cold_mist_04",
+        "cold_mist_05",
+        "cold_mist_06"
+      ]
+    },
+    {
+      "id": "white_firefly",
+      "sprites": [
+        "white_firefly_01",
+        "white_firefly_02",
+        "white_firefly_03",
+        "white_firefly_04"
+      ]
+    },
+    {
+      "id": "toxic_sap",
+      "sprites": [
+        "toxic_sap_01",
+        "toxic_sap_02",
+        "toxic_sap_03"
+      ]
+    }
+  ]
+}

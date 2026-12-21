@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>AmazoniaSombria.Client</RootNamespace>
+    <AssemblyName>AmazoniaSombria</AssemblyName>
+    <ApplicationIcon>Icon.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Icon.ico">
+      <LogicalName>Icon.ico</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Icon.bmp">
+      <LogicalName>Icon.bmp</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AmazoniaSombria.Core\AmazoniaSombria.Core.csproj" />
+    <ProjectReference Include="..\AmazoniaSombria.Infrastructure\AmazoniaSombria.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MonoGame.Framework.DesktopGL" />
+    <PackageReference Include="NVorbis" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Content tests parse sprite metadata and drive ActorView without a GraphicsDevice (ADR 0001). -->
+    <InternalsVisibleTo Include="AmazoniaSombria.Content.Tests" />
+    <InternalsVisibleTo Include="AmazoniaSombria.Client.Tests" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(Configuration)' == 'Release'">
+    <Compile Remove="Debug\**\*.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- License and attribution files ship with the game: MIT and CC BY require it. -->
+    <None Include="..\..\LICENSE;..\..\LICENSE-ASSETS.txt;..\..\CREDITS.md;..\..\THIRD_PARTY_NOTICES.md" Link="%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="..\..\Content\**\*" Link="Content\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\docs\GDD_ASSETS.json" Link="Content\Data\GDD_ASSETS.json" CopyToOutputDirectory="PreserveNewest" />
+    <!-- Tiled custom types and ground tileset: authored in content-src/tiled/, needed at runtime by TiledWorldReader. -->
+    <None Include="..\..\content-src\tiled\amazonia.tiled-project" Link="Content\World\amazonia.tiled-project" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\content-src\tiled\tilesets\*.tsj" Link="Content\World\Tilesets\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
