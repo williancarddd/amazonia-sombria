@@ -30,10 +30,64 @@ As imagens de telas avançadas foram capturadas no modo de desenvolvimento, com 
 **Requisitos**
 
 - Windows ou Linux de 64 bits, com placa de vídeo compatível com OpenGL.
-- [SDK do .NET 10](https://dotnet.microsoft.com/download/dotnet/10.0).
-- Git.
+- [SDK do .NET 10](https://dotnet.microsoft.com/download/dotnet/10.0) (o *SDK*, não apenas o *Runtime*).
+- [Git](https://git-scm.com/downloads).
 
-**Rodar**
+### 1. Instalar o .NET 10
+
+**Windows** (PowerShell ou Terminal):
+
+```powershell
+winget install Microsoft.DotNet.SDK.10
+winget install Git.Git
+```
+
+Sem o `winget`, baixe o instalador do SDK 10.0 na [página de download](https://dotnet.microsoft.com/download/dotnet/10.0) e execute-o.
+
+**Ubuntu 24.04 ou mais novo:**
+
+```bash
+sudo apt-get update
+sudo apt-get install -y dotnet-sdk-10.0 git
+```
+
+**Ubuntu 22.04** (precisa do repositório *backports* antes):
+
+```bash
+sudo add-apt-repository ppa:dotnet/backports
+sudo apt-get update
+sudo apt-get install -y dotnet-sdk-10.0 git
+```
+
+**Debian 12 ou 13** (troque `13` por `12` no endereço se for o caso):
+
+```bash
+wget https://packages.microsoft.com/config/debian/13/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
+sudo dpkg -i packages-microsoft-prod.deb
+rm packages-microsoft-prod.deb
+sudo apt-get update
+sudo apt-get install -y dotnet-sdk-10.0 git
+```
+
+**Fedora:**
+
+```bash
+sudo dnf install dotnet-sdk-10.0 git
+```
+
+**Outras distribuições** (script oficial da Microsoft, instala na sua pasta de usuário):
+
+```bash
+curl -L https://dot.net/v1/dotnet-install.sh -o dotnet-install.sh
+chmod +x dotnet-install.sh
+./dotnet-install.sh --channel 10.0
+echo 'export DOTNET_ROOT=$HOME/.dotnet' >> ~/.bashrc
+echo 'export PATH=$PATH:$DOTNET_ROOT:$DOTNET_ROOT/tools' >> ~/.bashrc
+```
+
+Abra um terminal novo e confira: `dotnet --version` deve começar com `10.`. Mais detalhes na documentação da Microsoft para [Windows](https://learn.microsoft.com/dotnet/core/install/windows) e [Linux](https://learn.microsoft.com/dotnet/core/install/linux).
+
+### 2. Baixar e rodar
 
 ```bash
 git clone https://github.com/williancarddd/amazonia-sombria.git
@@ -74,6 +128,78 @@ No Linux, `tools/install_linux_desktop_entry.sh` cria um atalho do jogo no menu 
 | Animais | Ágil, corpo a corpo | "Caço em movimento, entrando e saindo sem ser tocado." |
 
 A cada Grau você distribui Força, Destreza, Vigor e Espírito; a cada Grau par, escolhe um de dois ramos nas **Raízes do Caminho**.
+
+## Mecânicas
+
+### Movimento e exploração
+
+A câmera é fixa, vista de cima; a roda do mouse aproxima. Você anda pelo teclado ou clicando no chão, e pode correr, esquivar e saltar. A **esquiva** dá um instante de invulnerabilidade e o **salto** vence pequenos obstáculos; nenhum dos dois gasta Seiva. Água rasa é atravessável; rio fundo só por ponte ou passagem. Os **Selos de Raiz** fecham as passagens e somem conforme a história libera cada região.
+
+### Combate e Seiva
+
+- O **ataque básico** é livre. As **habilidades** (teclas `1` a `7`) gastam **Seiva** e têm recarga; a Seiva volta sozinha com o tempo.
+- No modo **Ao Segurar**, a mira aparece no chão enquanto a tecla está pressionada e a habilidade sai ao soltar.
+- Com arma à distância, **marque um alvo** (`C`) para atacar enquanto anda, um pouco mais devagar.
+- Há golpes críticos, escudos, atordoamento, lentidão, empurrão e inimigos **marcados** (recebem mais dano) ou **enfraquecidos** (causam menos).
+- Os elementos combinam: o **Estalo de Tormenta** se propaga pelo chão molhado.
+
+| Inimigo | Como lidar |
+|---|---|
+| Vulto-Tocado | Ataca de perto; bom para aprender o ritmo |
+| Fera-Torta | Golpeia rápido, com pouco aviso |
+| Casca-Funda | Armadura na frente: sofre só 40% do dano frontal, então **flanqueie** |
+| Cuspidor de Timbó | Ataca de longe e tenta manter distância |
+| Eco-Faminto | Usa uma isca sonora para atrair você a uma emboscada |
+
+### Furtividade
+
+Os inimigos enxergam em um cone. Dentro da **vegetação fechada** você só é visto de muito perto, mas atacar revela sua posição por um instante. **Correr** faz você ser notado de mais longe. No **Breu** a escuridão encurta a visão deles, mas nas regiões mais perigosas o raio de detecção cresce; se você carrega a Lanterna de Copaíba, eles o veem como de dia. Chefes enxergam através dos arbustos.
+
+### Progressão
+
+O Grau máximo é **15**. A cada novo Grau você ganha Vitalidade e **2 pontos de atributo**:
+
+| Atributo | Efeito principal |
+|---|---|
+| Força | Ataque |
+| Destreza | Chance de crítico e velocidade de ataque |
+| Vigor | Vitalidade, defesa e força dos escudos |
+| Espírito | Seiva máxima e regeneração |
+
+Cada Caminho tira seu poder de um atributo: Pedra usa Força; Estações usa Espírito; Flora e Mortos usam Destreza; Animais dividem entre Destreza e Vigor.
+
+- **Raízes do Caminho** (`K`): a cada Grau par você escolhe **1 de 2** habilidades, passivas ou modificadores.
+- **Rito da Muda:** refaz as escolhas de graça na Fogueira da Clareira, a cada 30 minutos.
+- **Dádivas de Vila:** ajudar cada aldeia elemental ensina uma habilidade dela. Na aldeia do seu próprio elemento, você recebe uma Maestria.
+
+### Equipamento, itens e economia
+
+- Três espaços visíveis no personagem: **Empunhadura** (arma), **Veste** (defesa) e **Talismã** (bônus). A maioria das armas é exclusiva de um Caminho.
+- O **Bornal** (`B`) tem 20 espaços; consumíveis empilham até 5.
+- **Âmbar** é a moeda, usada nas **Cabanas de Troca** de cada região.
+- **Extrato de Sangue-de-Dragão** (`Q`) recupera Vitalidade e **Caldo de Guaraná** (`R`) recupera Seiva, aos poucos, em 3 segundos.
+- A **Cabaça de Fumaça** (`F`) quebra a perseguição e esconde você por 3 segundos; a **Lanterna de Copaíba** ilumina o Breu.
+- O **Pergaminho das Cinzas** (`T`) leva até a fogueira de uma vila já aberta.
+
+### Fogueiras, salvamento e morte
+
+- `F5` salva quando você está perto de uma **Fogueira de Pedra**. O jogo também salva sozinho a cada minuto e ao fechar. São **3 perfis**.
+- Parado junto à fogueira por 5 segundos, Vitalidade e Seiva começam a se recuperar.
+- Ao cair, você volta à última fogueira e o equipamento **perde durabilidade**. Com durabilidade zero, o item deixa de dar bônus até ser reparado com o **Pergaminho de Benzedura**.
+
+### Tempo e estações
+
+- O dia dura cerca de **10 minutos**: **Hora Clara**, **Boca da Noite** e **Breu**.
+- As águas seguem quatro estações: **Cheia** (margens alagadas), **Vazante** (lama que atrasa o passo), **Estio** (chão seco e firme) e **Tormenta** (chuva e raios).
+
+### Dificuldades
+
+| | Fácil | Normal | Difícil |
+|---|---|---|---|
+| Vida e dano dos inimigos | 75% | 100% | 135% |
+| Experiência | 115% | 100% | 90% |
+| Âmbar encontrado | 115% | 100% | 95% |
+| Durabilidade perdida ao cair | 15% | 25% | 35% |
 
 ## Controles
 
